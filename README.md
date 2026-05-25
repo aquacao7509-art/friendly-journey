@@ -1,1 +1,0 @@
-mail receive link add# friendly-journey
