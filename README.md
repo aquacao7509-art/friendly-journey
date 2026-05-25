@@ -1,1 +1,1 @@
-# friendly-journey
+mail receive link add# friendly-journey
